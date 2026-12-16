@@ -9,6 +9,7 @@
 > **Fork Curation Notice (Updated 2026-12-15)**  
 > - **Cleaned**: Removed **141** confirmed dead links (`DNS/404/410`) and **10** hijacked/parked/gambling-redirect domains (WAF/403 sites preserved).  
 > - **Risk Flagged**: Marked **27** surviving high-risk tools with `🔴 [LEGAL REDLINE: ...]` (unauthorized CCTV, exploit/brute-force scanners, leaked credential/citizen DBs, token dumpers, card-fraud/fake-evidence generators). **Do NOT use flagged tools against unauthorized targets.**
+> - **Privacy Flagged**: Marked **37** high-privacy-risk tools with `🟠 [HIGH PRIVACY RISK: ...]` (biometric face search, AI photo geolocation, physical tracking/people-search doxxing, misconfigured cloud buckets/open directories). Avoid biometric scraping, stalking, doxxing, or downloading exposed third-party PII.
 
 
 
@@ -220,12 +221,12 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
-| 🌐  [Telegram Business Profiles Map](https://map.telesint.dev/) | Worldwide interactive map with almost 400K Telegram business profiles. Show geo coordinates, owners usernames, opening hours, addresses and IDs. |
+| 🌐  🟠 **[HIGH PRIVACY RISK: Mass Geo-Indexed User Profiles]** [Telegram Business Profiles Map](https://map.telesint.dev/) | Worldwide interactive map with almost 400K Telegram business profiles. Show geo coordinates, owners usernames, opening hours, addresses and IDs. |
 | 🪦  [photo-map.ru](http://photo-map.ru/) | search geotagged photos from VK.com |
 | 🪦  [Snapchat map](https://map.snapchat.com/) |     |
 | 🌐  [YouTube Geofind](https://mattw.io/youtube-geofind/) | View YouTube geottaged video on map |
 | 🌐  [Flickr Photo Map](https://www.flickr.com/map) |     |
-| 🌐  [I know where your cat lives](https://iknowwhereyourcatlives.com/cat/99638e1fe0) | geottaged photo from Instagram with #cat hashtag |
+| 🌐  🟠 **[HIGH PRIVACY RISK: Geotagged Personal Photo Tracking]** [I know where your cat lives](https://iknowwhereyourcatlives.com/cat/99638e1fe0) | geottaged photo from Instagram with #cat hashtag |
 | 🪦  [Trendsmap.com](https://www.trendsmap.com/map) | Explore most popular #Twitter trends, hashtags and users on the worldmap |
 | 🌐  [Pastvu.com](https://pastvu.com/) | View historical photos taken at a particular location on a map. |
 | 🌐  [BirdHunt](https://birdhunt.co/) | A very simple tool that allows you to select a geolocation/radius and get a list of recent tweets made in that place. |
@@ -483,7 +484,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
-| [Surveillance under Surveillance](https://sunders.uber.space/) | World map of surveillance camera locations (mostly Europe and neighbor countries). For some cameras detailed information is given: geo coordinates, type, mount, timestamp etc|
+| 🟠 **[HIGH PRIVACY RISK: Surveillance Camera Mapping]** [Surveillance under Surveillance](https://sunders.uber.space/) | World map of surveillance camera locations (mostly Europe and neighbor countries). For some cameras detailed information is given: geo coordinates, type, mount, timestamp etc|
 | 🔴 **[LEGAL REDLINE: Unauthorized CCTV]** [Insecam.org](http://www.insecam.org/) |     |
 | [Earthcam](https://www.earthcam.com/) |     |
 | [Camstreamer](https://camstreamer.com/live/map) |     |
@@ -503,13 +504,13 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
-| [Oceanir](https://oceanir.ai/) | Estimates where a photo or video frame was taken from what is visible in it (signs, buildings, roads, terrain), when there is no GPS data. Shows candidate places and the clues behind each so you can check them on a map. Partly free. |
-| [Picarta](https://picarta.ai/) | Finds where any photo was taken in the world using Artificial Intelligence. |
-| [GeoSeer](https://geoseeer.com/) | AI-powered agentic geolocation from images, or video |
-| [GeoLocator](https://geolocator.app/) |  Reaches 91.2% country accuracy on our own 478-photo benchmark of outdoor photographs, and returns city-level coordinates — a 2.8 km median error for photos taken near a town, 36.7 km across the whole outdoor set. Upload a photo and get a ranked location with the evidence behind it in about 9 seconds.  |
-| [GeoAxis](https://geoaxis.ai/) | Upload any photo. GeoAxis returns ranked locations with confidence scores and the evidence behind each one - meter-level in 2,300+ cities, no GPS or EXIF needed. |
-| [FindPicLocation](https://findpiclocation.com/en) | Location finder reads landmarks, signage, terrain and shadow to identify where a picture was taken — usually within a city block.  | 
-| [WhereMatch](https://wherematch.com/) | Estimates where a photo was taken from what is visible in it (buildings, signs, roads, vegetation, terrain), with no EXIF or GPS data needed. Returns country, city and spot with a confidence for each, the clues it used and up to three alternative places. Free while in testing, five photos a day, no account. Treat the result as a lead to verify. |
+| 🟠 **[HIGH PRIVACY RISK: AI Geolocation / Doxxing Risk]** [Oceanir](https://oceanir.ai/) | Estimates where a photo or video frame was taken from what is visible in it (signs, buildings, roads, terrain), when there is no GPS data. Shows candidate places and the clues behind each so you can check them on a map. Partly free. |
+| 🟠 **[HIGH PRIVACY RISK: AI Geolocation / Doxxing Risk]** [Picarta](https://picarta.ai/) | Finds where any photo was taken in the world using Artificial Intelligence. |
+| 🟠 **[HIGH PRIVACY RISK: AI Geolocation / Doxxing Risk]** [GeoSeer](https://geoseeer.com/) | AI-powered agentic geolocation from images, or video |
+| 🟠 **[HIGH PRIVACY RISK: AI Geolocation / Doxxing Risk]** [GeoLocator](https://geolocator.app/) |  Reaches 91.2% country accuracy on our own 478-photo benchmark of outdoor photographs, and returns city-level coordinates — a 2.8 km median error for photos taken near a town, 36.7 km across the whole outdoor set. Upload a photo and get a ranked location with the evidence behind it in about 9 seconds.  |
+| 🟠 **[HIGH PRIVACY RISK: AI Geolocation / Doxxing Risk]** [GeoAxis](https://geoaxis.ai/) | Upload any photo. GeoAxis returns ranked locations with confidence scores and the evidence behind each one - meter-level in 2,300+ cities, no GPS or EXIF needed. |
+| 🟠 **[HIGH PRIVACY RISK: AI Geolocation / Doxxing Risk]** [FindPicLocation](https://findpiclocation.com/en) | Location finder reads landmarks, signage, terrain and shadow to identify where a picture was taken — usually within a city block.  | 
+| 🟠 **[HIGH PRIVACY RISK: AI Geolocation / Doxxing Risk]** [WhereMatch](https://wherematch.com/) | Estimates where a photo was taken from what is visible in it (buildings, signs, roads, vegetation, terrain), with no EXIF or GPS data needed. Returns country, city and spot with a confidence for each, the clues it used and up to three alternative places. Free while in testing, five photos a day, no account. Treat the result as a lead to verify. |
 | [Max Intel Video Location Finder](https://maxintel.org/video-location-finder.html) | Reads the signs, scenery, sound and metadata in a video, ranks likely countries with optional on-device AI guesses and links next steps. Free, runs in the browser, nothing is uploaded. |
 
 ⚠️ If you work in Law Enforcement, you can get access to the undisputed market leader in AI geolocation -  Raven (GeoSpy).
@@ -929,7 +930,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
-| [Tiktok Stalker](https://einzzcookie.org/) | User Info, User Like Activity, User Post Activity, User Private Video Info, User Analytics, User Repost Scanner, User Comment Scanner, Video Info, Video Downloader, Sharing Link Info, Fake Sharing Link, Anonym Sharing Link, User QR Generator and more |
+| 🟠 **[HIGH PRIVACY RISK: Stalking / Tracking Link Risk]** [Tiktok Stalker](https://einzzcookie.org/) | User Info, User Like Activity, User Post Activity, User Private Video Info, User Analytics, User Repost Scanner, User Comment Scanner, Video Info, Video Downloader, Sharing Link Info, Fake Sharing Link, Anonym Sharing Link, User QR Generator and more |
 | [Tiktok Timestamp](https://bellingcat.github.io/tiktok-timestamp/) | determines the time of publication of the video to the nearest second. Just copy the link. |
 | [TikTok Scraper](https://github.com/drawrowfly/tiktok-scraper) | scrapping video from user, trend or hashtag feed, extracting video's or user's metadata, downloading video or music, processing a list of clips or users from a file |
 | [TikTok Downloader](https://tiktokdownloader.com/) | TikTok Video Downloader |
@@ -996,7 +997,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | --- | --- |
 | [ClubHouse users.db](https://clubhousedb.com/) | search users by nickname and keyword in profile |
 | [roomsofclubhouse.com](https://roomsofclubhouse.com/) | search open and scheduled rooms |
-| [search4faces.com/ch00](https://search4faces.com/ch00/index.html) | reverse image face search by 4 millions 594 thousands #clubhouse avatars. |
+| 🟠 **[HIGH PRIVACY RISK: Biometric Face Search]** [search4faces.com/ch00](https://search4faces.com/ch00/index.html) | reverse image face search by 4 millions 594 thousands #clubhouse avatars. |
 
 ### [](#linkedin)Linkedin
 
@@ -1180,7 +1181,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Storysaver.net](https://www.storysaver.net) | download Instagram stories. |
 | [Instagram Scraper](https://apify.com/jaroslavhejlek/instagram-scraper) | Scrape info about accounts, posts, stories and comment |
 | [Instagram Hashtag Scraper](https://console.apify.com/actors/reGe1ST3OBgYZSsZJ) | Enter hashtag name and scrape all post tagged it. Get caption, commentsCount, photo dimensions, URL, other hashtags and other details in CSV, JSON or XLS table. |
-| [Tenai](https://github.com/novitae/Tenai) | Simple tool that uncover some followers of a private #Instagram account |
+| 🟠 **[HIGH PRIVACY RISK: Private Account Follower Probing]** [Tenai](https://github.com/novitae/Tenai) | Simple tool that uncover some followers of a private #Instagram account |
 | [TrendHero](https://trendhero.io/) | An Instagram profile search tool with a huge number of filters and the ability to view profile statistics. |
 | [INSTALOADER](https://github.com/instaloader/instaloader) | Allows to download Instagram posts, photos, stories, comments, geolocation tags and more from #instagram |
 | [InsFo](https://chrome.google.com/webstore/detail/insfo-export-instagram-fo/bckleejkdhlponanidmjfjdigpahlado/related) | The ultimate simple tool for saving followers/following an Instagram account to a table. |
@@ -1210,7 +1211,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
-| [GHunt](https://github.com/mxrch/GHunt) | google account investigation tool |
+| 🟠 **[HIGH PRIVACY RISK: Google Account & Maps Trail Profiling]** [GHunt](https://github.com/mxrch/GHunt) | google account investigation tool |
 | [Ghunt Online Version](https://gmail-osint.activetk.jp/) | Get info about Google account by email: - name - default profile  and cover pictures; - calendar events and timezone; - Google Maps reviews; - Google Plus and Google Chat data; |
 
 ### [](#patreon)Patreon
@@ -1463,8 +1464,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
-| >_ [Telegram Nearby Map](https://github.com/tejado/telegram-nearby-map) | Discover the location of nearby Telegram users on OpenStreetMap |
-| 🌐 [Telegram business profiles map](https://map.telesint.dev/) | Worldwide interactive map with almost 400K Telegram business profiles. Show geo coordinates, owners usernames, opening hours, addresses and IDs. |
+| >_ 🟠 **[HIGH PRIVACY RISK: Physical Triangulation / Stalking]** [Telegram Nearby Map](https://github.com/tejado/telegram-nearby-map) | Discover the location of nearby Telegram users on OpenStreetMap |
+| 🌐 🟠 **[HIGH PRIVACY RISK: Mass Geo-Indexed User Profiles]** [Telegram business profiles map](https://map.telesint.dev/) | Worldwide interactive map with almost 400K Telegram business profiles. Show geo coordinates, owners usernames, opening hours, addresses and IDs. |
 | 🌐  [Tgpages Atlas](https://tgpages.com/atlas/map/) | Map of 1 million Telegram channels, based on an analysis of more than 200 million posts. Help to find similar channels. |
 
 #### Command line/self-hosted tools
@@ -1480,7 +1481,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 |  >_ [Telescan](https://github.com/pielco11/telescan) | Search users in groups (and in which groups is the user) by id, username or phone number |
 |  >_ [TeleTracker](https://github.com/tsale/TeleTracker) | Simple #Python scripts for working with Telegram API: send message to a channel, download content from channel and gathering info about channel or chat. |
 |  >_ [TOSINT (Telegram OSINT)](https://github.com/drego85/tosint) | A tool for collecting and organizing information from Telegram bots and channels. |
-|  >_ [Telegram Phone Number Checker](https://github.com/bellingcat/telegram-phone-number-checker) | Python tool/script to check if phone numbers are connected to Telegram accounts.  |
+|  >_ 🟠 **[HIGH PRIVACY RISK: Phone-to-Identity Enumeration]** [Telegram Phone Number Checker](https://github.com/bellingcat/telegram-phone-number-checker) | Python tool/script to check if phone numbers are connected to Telegram accounts.  |
 |  >_ [TelegramOSINTPolo](https://github.com/Ironship/TelegramOSINTPolo) | Download posts from Telegram feeds and save them to text files for later OSINT AI use |
 |  >_ [Telegram similar channels)](https://github.com/SocialLinks-IO/telegram-similar-channels) | Telegram similar channels search tool (CLI + Maltego) |
 |  >_ [Telegram Tracker](https://github.com/estebanpdl/telegram-tracker) | Telegram Tracker collects public Telegram channels through Telegram's API and turns the collected files into a messages dataset and a channel network.  |
@@ -1531,7 +1532,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Watools.io](https://watools.io/download-profile-picture) | download whatsapp profile picture |
 | [WAGSCRAPER](https://github.com/riz4d/WaGpScraper) | Scraps Whatsapp Group Links From Google Results And Gives Working Links (with group names and images) |
 | [WhatsApp Checker](http://2chat.co/tools/whatsapp-checker) | An online tool and API that claims to retrieve a WhatsApp profile image using a phone number.|
-| [CheckLeaked WhatsApp Checker](https://whatsapp.checkleaked.cc/) | Enter a phone number to see whether it is registered on WhatsApp, plus the public profile picture, display name, about/status text and personal/business flag. The number is not messaged or notified. Free account with a limited number of lookups; paid credits and an API for bulk |
+| 🟠 **[HIGH PRIVACY RISK: Phone-to-Profile Lookup]** [CheckLeaked WhatsApp Checker](https://whatsapp.checkleaked.cc/) | Enter a phone number to see whether it is registered on WhatsApp, plus the public profile picture, display name, about/status text and personal/business flag. The number is not messaged or notified. Free account with a limited number of lookups; paid credits and an API for bulk |
 
 
 ### [](#wechat)WeChat
@@ -2039,7 +2040,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
-| 🌐 [Lenso](https://lenso.ai/en) | AI Reverse Image Search. Find places, people, duplicates, and more.  |
+| 🌐 🟠 **[HIGH PRIVACY RISK: Biometric Face Search]** [Lenso](https://lenso.ai/en) | AI Reverse Image Search. Find places, people, duplicates, and more.  |
 | 🌐 [Bing Visual Image Search](https://explore.microsoft.com/en-gb/bing/visual-search/) |  |
 | 🌐 [TinEye](https://tineye.com/) | Search over 86.7 billion images and find where images appear online. Using TinEye is private and we do not save your search images.  |
 | 🌐 [pic.sogou.com](https://pic.sogou.com/) | Chinese reverse image search engine. |
@@ -2055,15 +2056,15 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
-| 🌐 [FaceSeek](https://www.faceseek.online/face-search) | Upload a photo and find where that face appears across the public web and social media. Free daily searches, no account, no credits. |
-| 🌐 [PimEyes](https://pimeyes.com/en) | Face Search And Reverse Image Search Engine. |
-| 🌐 [FaceCheckID](https://facecheck.id/) | Find People Online by Photo  |
-| 🌐 [Search4faces](https://search4faces.com/) | Search4faces is a reverse face search engine that can help you to find photos of a person all across the web. We use facial recognition, artificial intelligence and machine learning to perform a reverse image search. You can find the right person or someone very similar to him in a few seconds. The result is a link to the profile of the found person in the social network vk.com, ok.ru and others. |
+| 🌐 🟠 **[HIGH PRIVACY RISK: Biometric Face Search]** [FaceSeek](https://www.faceseek.online/face-search) | Upload a photo and find where that face appears across the public web and social media. Free daily searches, no account, no credits. |
+| 🌐 🟠 **[HIGH PRIVACY RISK: Biometric Face Search]** [PimEyes](https://pimeyes.com/en) | Face Search And Reverse Image Search Engine. |
+| 🌐 🟠 **[HIGH PRIVACY RISK: Biometric Face Search]** [FaceCheckID](https://facecheck.id/) | Find People Online by Photo  |
+| 🌐 🟠 **[HIGH PRIVACY RISK: Biometric Face Search]** [Search4faces](https://search4faces.com/) | Search4faces is a reverse face search engine that can help you to find photos of a person all across the web. We use facial recognition, artificial intelligence and machine learning to perform a reverse image search. You can find the right person or someone very similar to him in a few seconds. The result is a link to the profile of the found person in the social network vk.com, ok.ru and others. |
 | 🌐 [PicTriev](https://www.pictriev.com/) | Searching faces on the web. |
-| 🪦 [Faceagle](https://faceagle.com) | A face-search service that claims to compare an uploaded photo against a database of 4,190,655 face images.|
+| 🪦 🟠 **[HIGH PRIVACY RISK: Biometric Face Search]** [Faceagle](https://faceagle.com) | A face-search service that claims to compare an uploaded photo against a database of 4,190,655 face images.|
 | 🪦 [SN Radar VK Photo Search](https://snradar.azurewebsites.net/) |  Vkontakte photos search   |
 | 🪦 [News Myseldon](https://news.myseldon.com/en/) | Search photo looks for famous and little-known (like minor officials) people. |
-| 🌐 [Surface](https://surfface.com/) | >10 billion indexed images, >250 million social profiles, U.S. public records, >22 million mugshots and criminal records, >700,000 registered sex offenders |
+| 🌐 🟠 **[HIGH PRIVACY RISK: Biometric Face & Mugshot Search]** [Surface](https://surfface.com/) | >10 billion indexed images, >250 million social profiles, U.S. public records, >22 million mugshots and criminal records, >700,000 registered sex offenders |
 
 
 #### Clothing/shopping
@@ -2223,7 +2224,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
-| [Face Recognition](https://github.com/ageitgey/face_recognition) | facial recognition api for Python and the command line |
+| 🟠 **[HIGH PRIVACY RISK: Biometric Face Recognition]** [Face Recognition](https://github.com/ageitgey/face_recognition) | facial recognition api for Python and the command line |
 | [Facial composite (identikit) maker](http://facemaker.uvrg.org/) |     |
 | [Face Detection and comprasion](https://6mzld2.csb.app/) | Sometimes it can be difficult to determine if photos taken at different ages belong to the same person. In such a situation, this tool will help.  | 
 | [FaceOnLive](https://faceonlive.com/) | Passive Face Liveness Detection and Face Recognition SDKs. |
@@ -2349,7 +2350,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 ### [](#open-directories-search)Open directories search engines
 | Link | Description |
 | --- | --- |
-| [EyeDex](https://www.eyedex.org/) | Open directory search engine: 1.3 PB, 21,178,766 files, 5,229,942 directories, 161 servers |
+| 🟠 **[HIGH PRIVACY RISK: Open Directories / Exposed Data Risk]** [EyeDex](https://www.eyedex.org/) | Open directory search engine: 1.3 PB, 21,178,766 files, 5,229,942 directories, 161 servers |
 | [Open Directory Finder](http://ewasion.github.io/opendirectory-finder/) | Generates queries for different search engines, including Google, StartPage, and FilePursuit, to find direct download links to files such as movies, books, videos, and images. |
 | [Open Directory Search Tool](http://opendirsearch.abifog.com) | A simple online tool that generates queries to Google to search for audio, video, ebooks and archives in open directories on different servers. |
 | [Files-Explorer](https://chromewebstore.google.com/detail/files-explorer/cmibdnmeihbjkdgnohgjeelkofcnfhid) | Do you use Google dork "intitle:index of site:*.yourtarget.com"? This extension allows you to make viewing files in open directories more convenient. For example, it displays images as thumbnails without downloading them. |
@@ -2426,7 +2427,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
-| [Pasta](https://github.com/Kr0ff/Pasta) | Pastebin scraper, which generates random paste addresses and checks if there is any text in them. |
+| 🟠 **[HIGH PRIVACY RISK: Pastebin Leak Scraping]** [Pasta](https://github.com/Kr0ff/Pasta) | Pastebin scraper, which generates random paste addresses and checks if there is any text in them. |
 | [Pastebin-Bisque](https://github.com/bbbbbrie/pastebin-bisque) | Command line #python tool, which downloads all the pastes of a particular #Pastebin user. |
 
 
@@ -2436,8 +2437,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
-| [buckets.grayhatwarfare.com](http://buckets.grayhatwarfare.com) | Amazon Public Buckets Search |
-| [osint.sh/buckets](http://osint.sh/buckets) | Azure Public Buckets Search |
+| 🟠 **[HIGH PRIVACY RISK: Misconfigured S3 Buckets / PII Risk]** [buckets.grayhatwarfare.com](http://buckets.grayhatwarfare.com) | Amazon Public Buckets Search |
+| 🟠 **[HIGH PRIVACY RISK: Misconfigured Azure Blobs / PII Risk]** [osint.sh/buckets](http://osint.sh/buckets) | Azure Public Buckets Search |
 
 ### [](#bugbountyvulnerabilities-search-tools)Bugbounty/vulnerabilities search tools
 
@@ -2694,7 +2695,7 @@ You also may interested [Awesome IP Search Engines Github repo](https://github.c
 | [Search-That-Hash](https://github.com/HashPals/Search-That-Hash) | Python tool for automating password hash detection (based on Hashcat). It can work with single strings as well as with long lists of hashes from a text file. Useful for investigating data leaks |
 | [Dehashed](https://dehashed.com/) | Tool for searching for data leaks (search by email, password, phone, username, domain etc)
 DeHashed API tool allows to automate this process and search large lists of input data. |
-| [CheckLeaked](https://checkleaked.cc/) | Check if an email, username or phone appears in a data breach, with the sources shown. Free searches, a developer API and Telegram/Discord bots |
+| 🟠 **[HIGH PRIVACY RISK: Breach / Identity Aggregation]** [CheckLeaked](https://checkleaked.cc/) | Check if an email, username or phone appears in a data breach, with the sources shown. Free searches, a developer API and Telegram/Discord bots |
 | 🔴 **[LEGAL REDLINE: Leaked Password DB]** [LeakSearch](https://github.com/JoelGMSec/LeakSearch) | A command-line Python tool for searching leaked-password databases. Use only for authorized security checks, and never search for or use other people’s credentials. |
 
 ### [](#ids) IDs
@@ -2702,7 +2703,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 
 | Link | Description |
 | --- | --- |
-| [KD6-3.7](https://github.com/duk3r4/KD6-3.7) | Python tool for getting additional information about ID holders from different countries |
+| 🟠 **[HIGH PRIVACY RISK: ID Holder Profiling]** [KD6-3.7](https://github.com/duk3r4/KD6-3.7) | Python tool for getting additional information about ID holders from different countries |
 
 
 
@@ -2828,13 +2829,13 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [My CSE for search in 48 pastebin sites](https://cipher387.github.io/pastebinsearchengines/) |     |
 | [Cybernews RockYour2021](https://cybernews.com/personal-data-leak-check/) | check if your data has been leaked |
 | [GoFindWho People Search](https://gofindwho.com/) | More than 300 tools for gathering information about people in one. Search by name, username, phone, adress, company name. |
-| [That's them people search](https://thatsthem.com/people-search) |     |
-| [Anywho](https://anywho.com/) | Search for people in #USA. Enter first and last name to get age, address, and part of phone number (free) |
+| 🟠 **[HIGH PRIVACY RISK: People Search / Address Doxxing]** [That's them people search](https://thatsthem.com/people-search) |     |
+| 🟠 **[HIGH PRIVACY RISK: People Search / Address Doxxing]** [Anywho](https://anywho.com/) | Search for people in #USA. Enter first and last name to get age, address, and part of phone number (free) |
 | [Usersearch.org](https://usersearch.org/index.php) | search people by nickname, phone or email |
 | [Ellis Island](http://heritage.statueofliberty.org) | online searchable database of 65 million arrivals to #NewYork between (late 19th and early 20th century). |
 | [recordsearch.naa.gov.au](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/PassengerSearch.aspx) | National archives of #Australia |
-| [SpyDialer](https://www.spydialer.com/) | Free search contact information by phone number, name, address or email |
-| [Decoding Social Security Numbers in One Step](https://stevemorse.org/ssn/ssn.html) |     |
+| 🟠 **[HIGH PRIVACY RISK: Phone & Identity Lookup]** [SpyDialer](https://www.spydialer.com/) | Free search contact information by phone number, name, address or email |
+| 🟠 **[HIGH PRIVACY RISK: SSN Decoding / Privacy Risk]** [Decoding Social Security Numbers in One Step](https://stevemorse.org/ssn/ssn.html) |     |
 | [Inmate Database Search](http://inmateinfo.indy.gov/IML) |     |
 | [Offendersearch](https://offendersearch.app) | Search 58 US sex offender registries — the 50 states, DC and US territories — in one query; scored results with links to the official record. Free trial, paid API beyond it. |
 | [Scamdigger.com](http://scamdigger.com/) | search in #scammers database by name, IP-adress, email or phone |
@@ -2843,7 +2844,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [FEI Database Person Search](https://data.fei.org/Person/Search.aspx) | If the person you are researching is related to equestrian sports, check the FEI database for information about him or her. There you can find cards of riders, horse owners, grooms and fans around the world. |
 | [Name Variant Search](https://bellingcat.github.io/name-variant-search/#gsc.tab=0) | Type in a name and get a list of possible spelling options (+ quick links to Google, DuckDuckGo and Facebook searches for each option) |
 | [LEAKEY](https://github.com/rohsec/LEAKEY/) | #bash script which checks and validates for leaked credentials (45 types). |
-| [OSINT.SX](https://osint.sx/) | (PAID) Enter an email, phone number, username or full name and check hundreds of sites at once for registered accounts, with the names, photos and other details each site shows. Also has an API. Plans from $10 a month, card or crypto. |
+| 🟠 **[HIGH PRIVACY RISK: Cross-Site Identity Aggregation]** [OSINT.SX](https://osint.sx/) | (PAID) Enter an email, phone number, username or full name and check hundreds of sites at once for registered accounts, with the names, photos and other details each site shows. Also has an API. Plans from $10 a month, card or crypto. |
 | [LittleSis](http://littlesis.org) | A free database mapping connections between public figures and organizations, with 10,930,620 citations, 1,798,375 relationships, 295,011 people, and 130,615 organizations. |
 | [NPD Breach Check](http://npd.pentester.com) | A tool claiming to check whether personal data was affected by the National Public Data breach.|
 | [Breach House](https://breach.house/) | Free, open search over ransomware leaks, stealer logs, traditional breaches and leads, by company, domain or email. |
