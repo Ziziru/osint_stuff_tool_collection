@@ -7,6 +7,7 @@
 </div>
 
 > **Fork Curation Notice (Updated 2026-12-15)**  
+> - **Quick Start**: 👉 **[CURATED_GUIDE.md (精选实战能力指南)](./CURATED_GUIDE.md)** — Filtered down to **104 actively maintained, verified tools** (90 entries) organized by 9 practical capability scenarios (all dead links, stale repos, and `🔴` legal redline tools excluded).  
 > - **Cleaned**: Removed **141** confirmed dead links (`DNS/404/410`) and **10** hijacked/parked/gambling-redirect domains (WAF/403 sites preserved).  
 > - **Risk Flagged**: Marked **27** surviving high-risk tools with `🔴 [LEGAL REDLINE: ...]` (unauthorized CCTV, exploit/brute-force scanners, leaked credential/citizen DBs, token dumpers, card-fraud/fake-evidence generators). **Do NOT use flagged tools against unauthorized targets.**
 > - **Privacy Flagged**: Marked **37** high-privacy-risk tools with `🟠 [HIGH PRIVACY RISK: ...]` (biometric face search, AI photo geolocation, physical tracking/people-search doxxing, misconfigured cloud buckets/open directories). Avoid biometric scraping, stalking, doxxing, or downloading exposed third-party PII.
